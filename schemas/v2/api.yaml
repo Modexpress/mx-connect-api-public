@@ -2222,7 +2222,7 @@ paths:
                 OrderReference:
                   type: string
                   description: Reference for the order used by the ordering party.
-                  maxLength: 25
+                  maxLength: 35
                   example: OrderReferenceExample
                 ClientReference:
                   type: string
@@ -3127,7 +3127,7 @@ paths:
                           OrderReference:
                             description: Reference for the order used by the ordering party.
                             type: string
-                            maxLength: 25
+                            maxLength: 35
                           ClientReference:
                             description: Reference used by the buyer/recipient for the order.
                             type: string

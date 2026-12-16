@@ -42,7 +42,7 @@
     "OrderReference": {
       "type": "string",
       "description": "Reference for the order used by the ordering party.",
-      "maxLength": 25
+      "maxLength": 35
     },
     "ClientReference": {
       "type": "string",
