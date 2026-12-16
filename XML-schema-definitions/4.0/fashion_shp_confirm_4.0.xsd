@@ -62,7 +62,7 @@ The id is unique among all the shipment execution result messages that were sent
 					<xs:documentation>The identification that the ordering party uses for the order.</xs:documentation>
 				</xs:annotation>
 			</xs:element>
-			<xs:element name="OrderReference" type="tns:OText25" minOccurs="0">
+			<xs:element name="OrderReference" type="tns:OText35" minOccurs="0">
 				<xs:annotation>
 					<xs:documentation>Reference for the order used by the ordering party.</xs:documentation>
 				</xs:annotation>

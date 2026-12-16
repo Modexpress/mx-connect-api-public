@@ -126,7 +126,7 @@ If no delivery time is indicated, 'D' is the default.
 For delivery times 'D' and ‘N’, the order must be received before the agreed cut-off time (on a working day) so that it can be send off to the carrier on time. Orders received after the cut-off time will be produced and send off to the carrier one working day later.</xs:documentation>
 				</xs:annotation>
 			</xs:element>
-			<xs:element name="OrderReference" type="tns:OText25" minOccurs="0">
+			<xs:element name="OrderReference" type="tns:OText35" minOccurs="0">
 				<xs:annotation>
 					<xs:documentation>Reference for the order used by the ordering party.</xs:documentation>
 				</xs:annotation>
